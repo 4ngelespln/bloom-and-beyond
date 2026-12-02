@@ -322,7 +322,7 @@
         <a href="/">Home</a>
         <a href="/shop">Shop</a>
         <a href="/contact" class="active">Contact</a>
-        <a href="/contact">Contact</a>
+        
     </nav>
 
     <div class="nav-icons">

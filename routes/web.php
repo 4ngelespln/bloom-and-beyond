@@ -137,5 +137,14 @@ Route::middleware('auth')->group(function () {
 
     Route::post('/checkout', [CartController::class, 'placeOrder'])
         ->name('checkout.place');
+
+Route::get('/checkout', [CartController::class, 'checkout'])
+->name('checkout');
+
+Route::post('/checkout', [CartController::class, 'placeOrder'])
+    ->name('checkout.place');
+
+    Route::get('/order-confirmation/{id}', [CartController::class, 'orderConfirmation'])
+    ->name('order.confirmation');
 });
 
