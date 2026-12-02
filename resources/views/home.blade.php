@@ -28,6 +28,42 @@
             background: #fffdf8;
         }
 
+
+.icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.icons a svg {
+    width: 25px !important;
+    height: 25px !important;
+    display: block;
+    stroke: #292929;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.icons .cart-badge {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: #d84eaa;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
         /* HEADER */
 
         header {
@@ -259,11 +295,40 @@
 
             <!-- HEADER ICONS -->
 
-            <div class="icons">
-                <a href="/shop" title="Search">⌕</a>
-                <a href="/login" title="Account">♙</a>
-                <a href="/shop" title="Cart">🛒</a>
-            </div>
+            
+<div class="icons">
+
+    <!-- SEARCH -->
+    <a href="/shop" title="Search">
+        <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-4-4"></path>
+        </svg>
+    </a>
+
+    <!-- PROFILE -->
+    <a href="/login" title="My Account">
+        <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"></path>
+        </svg>
+    </a>
+
+    <!-- CART -->
+    <a href="/cart" title="Shopping Cart">
+        <svg viewBox="0 0 24 24">
+            <path d="M2 3h2l3 13h12l3-9H5"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+
+       <span class="cart-badge">
+    {{ count(session('cart', [])) }}
+</span>
+    </a>
+
+</div>
+
 
         </div>
 

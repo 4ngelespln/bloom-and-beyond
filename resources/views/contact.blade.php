@@ -258,28 +258,99 @@
                 font-size: 24px;
             }
         }
+
+
+.nav-icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 22px;
+}
+
+.icon-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 35px;
+    height: 35px;
+    color: #302c2a;
+    text-decoration: none;
+}
+
+.icon-btn svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: #302c2a;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cart-icon {
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -7px;
+    right: -10px;
+    background: #e85db3;
+    color: white;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    padding: 0;
+}
+
     </style>
 </head>
 
 <body>
 
+
 <header>
     <div class="logo">
-        <img src="{{ asset('images/flower logo.png') }}" alt="Bloom & Beyond Logo">
-        <span>Bloom & Beyond</span>
+        🌷 Fresh Blooms
     </div>
 
     <nav>
         <a href="/">Home</a>
         <a href="/shop">Shop</a>
-        <a href="/about-us">About Us</a>
         <a href="/contact" class="active">Contact</a>
+        <a href="/contact">Contact</a>
     </nav>
 
     <div class="nav-icons">
-        <span>⌕</span>
-        <a href="/login" style="text-decoration:none;color:inherit;">♙</a>
-        <span>🛒</span>
+        <!-- Search -->
+        <a href="/shop" class="icon-btn" title="Search">
+            <svg viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16" y1="16" x2="21" y2="21"></line>
+            </svg>
+        </a>
+
+        <!-- Profile -->
+        <a href="/login" class="icon-btn" title="My Profile">
+            <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
+            </svg>
+        </a>
+
+        <!-- Cart -->
+        <a href="/cart" class="icon-btn cart-icon" title="My Cart">
+            <svg viewBox="0 0 24 24">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="19" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"></path>
+            </svg>
+            <span class="cart-count" id="cartCount">0</span>
+        </a>
     </div>
 </header>
 

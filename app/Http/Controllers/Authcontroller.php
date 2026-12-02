@@ -1,9 +1,5 @@
-
 <?php
-
 namespace App\Http\Controllers;
-
-use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
@@ -11,6 +7,8 @@ use App\Models\User;
 
 class AuthController extends Controller
 {
+    // Keep your existing login and register functions here.
+
     // REGISTER
     public function register(Request $request)
     {
